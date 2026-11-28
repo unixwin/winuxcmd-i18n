@@ -3679,6 +3679,7 @@
     "command.od.error.invalid_type_char": "od: 类型字符串 '{part}' 中的字符 '{ch}' 无效",
     "command.od.error.invalid_type_char_unnamed": "od: 类型字符串 '{part}' 中的字符无效",
     "command.od.error.invalid_width": "无效的宽度 {value}",
+    "command.od.error.invalid_width_fallback": "警告：无效宽度 {width}；改用 {fallback}",
     "command.od.error.no_type_with_strings": "转储字符串时不能指定类型",
     "command.od.error.operand_reason": "{file}: {reason}",
     "command.od.error.reading_standard_input": "读取 'standard input' 时出错",
