@@ -2609,6 +2609,8 @@
     "command.wpm.option.force": "在安全的情况下覆盖现有文件",
     "command.wpm.option.from": "从清单文件或 URL 安装软件包",
     "command.wpm.option.json": "输出机器可读 JSON",
+    "command.wpm.option.no-path": "不将根目录的 bin 目录添加到用户 PATH",
+    "command.wpm.option.path": "将根目录的 bin 目录添加到用户 PATH（links rebuild）",
     "command.wpm.option.plain": "仅输出软件包名称，供 export 使用",
     "command.wpm.option.proxy": "使用指定的 HTTP 代理进行下载",
     "command.wpm.option.root": "管理指定的 WinuxCmd 根目录",
