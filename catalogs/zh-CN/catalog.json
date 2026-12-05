@@ -2219,11 +2219,10 @@
     "command.stty.error.not_a_terminal": "stty: 标准输入：不是终端",
     "command.stty.error.permission_denied": "stty: {device}：权限不够",
     "command.stty.error.styles_exclusive": "stty: 详细输出和 stty 可读输出样式的选项\n互斥",
-    "command.stty.mode.iflag": " {ignbrk} -brkint -parmrk -istrip -inlcr -igncr {icrnl} -ixon -ixoff -iuclc -ixany -imaxbel -iutf8",
-    "command.stty.mode.lflag": " {echo} -echoe {echok} -echonl -noflsh -tostop {echoctl} -echoprt {echoke} -flusho -extproc",
+    "command.stty.mode.iflag": " {ignbrk} -brkint -ignpar -parmrk -inpck -istrip -inlcr -igncr {icrnl} {ixon} -ixoff -iuclc -ixany {imaxbel} {iutf8}",
+    "command.stty.mode.lflag": " {isig} {icanon} {iexten} {echo} {echoe} {echok} -echonl -noflsh -xcase -tostop {echoctl} -echoprt {echoke} -flusho -extproc",
     "command.stty.mode.min_time": "min = {value}; time = 0; ",
-    "command.stty.mode.oflag": " -opost -olcuc -ocrnl -onlcr -onocr -onlret -ofill -ofdel nl0 cr0 tab0 bs0 vt0 ff0",
-    "command.stty.mode.sane": "sane -icanon",
+    "command.stty.mode.oflag": " {opost} -olcuc -ocrnl {onlcr} -onocr -onlret -ofill -ofdel nl0 cr0 tab0 bs0 vt0 ff0",
     "command.stty.mode.special_chars": "intr = ^C; quit = ^\\; erase = ^?; kill = ^U; eof = ^D; eol = <undef>; eol2 = <undef>; swtch = <undef>; start = ^Q; stop = ^S; susp = ^Z; rprnt = ^R; werase = ^W; lnext = ^V; discard = ^O; ",
     "command.stty.mode.speed": "speed 38400 baud; rows {rows}; columns {cols}; line = 0;",
     "command.stty.option.all": "以人类可读的形式打印所有当前设置",
@@ -2231,7 +2230,7 @@
     "command.stty.option.save": "以 stty 可读的形式打印所有当前设置",
     "command.stty.synopsis": "stty [-a|--all] [-g|--save] [SETTING...]",
     "command.stty.target.standard_input": "标准输入",
-    "command.stty.usage": "用法: stty [-a|--all] [-g|--save] [SETTING...]\n打印或更改终端特性。\n\n处理连接到标准输入的 tty 线路，或 -F/--file 指定的设备。没有参数时，\n以人类可读的形式打印所有终端设置。\n\n  -a, --all     以人类可读的形式打印所有当前设置\n  -g, --save    以 stty 可读的形式打印所有当前设置\n  -F, --file    打开并使用指定设备，而不是标准输入\n      --help    显示此帮助并退出\n      --version 输出版本信息并退出\n",
+    "command.stty.usage": "Usage: stty [-a|--all] [-g|--save] [SETTING...]\nPrint or change terminal characteristics.\n\nHandle the tty line connected to standard input, or the device named\nby -F/--file.  With no arguments, prints all terminal settings in\nhuman-readable form.\n\n  -a, --all     print all current settings in human-readable form\n  -g, --save    print all current settings in a stty-readable form\n  -F, --file    open and use the specified device instead of stdin\n      --help    display this help and exit\n      --version output version information and exit\n",
     "command.sum.description": "计算文件的校验和并统计其块数。\n\n没有 FILE，或 FILE 为 - 时，读取标准输入。\n\n默认使用 BSD 算法（1024 字节块）。\n",
     "command.sum.option.r": "使用 BSD 求和算法（1024 字节块）",
     "command.sum.option.sysv": "使用 System V 求和算法（512 字节块）",
@@ -4159,7 +4158,10 @@
     "command.unexpand.error.tab_repeat_not_last": "'{specifier}' specifier only allowed with the last value",
     "command.unexpand.error.tab_specifier_not_start": "'{specifier}' specifier not at start of number: '{text}'",
     "command.unexpand.error.tab_too_large": "tab stop is too large '{text}'",
-    "command.unexpand.error.tab_zero": "tab size cannot be 0"
+    "command.unexpand.error.tab_zero": "tab size cannot be 0",
+    "command.stty.mode.cflag": "-parenb -parodd -cmspar cs8 -hupcl -cstopb cread -clocal -crtscts",
+    "command.stty.mode.changed_header": "speed 38400 baud; line = 0;",
+    "command.stty.mode.changed_min_time": "min = {value}; time = 0;"
   },
   "schema": 1
 }
