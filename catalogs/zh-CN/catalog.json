@@ -4157,7 +4157,6 @@
     "command.sha512sum.warning.mismatch_other": "WARNING: {count} computed checksums did NOT match",
     "command.sha512sum.warning.unreadable_one": "WARNING: {count} listed file could not be read",
     "command.sha512sum.warning.unreadable_other": "WARNING: {count} listed files could not be read",
-    "command.tac.error.invalid_regex": "Invalid regular expression",
     "command.tac.error.open_failed": "failed to open '{file}' for reading: {reason}",
     "command.tac.error.read_error": "{file}: read error",
     "command.tac.error.read_error_directory": "{file}: read error: Is a directory",
