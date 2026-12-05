@@ -1306,6 +1306,7 @@
     "command.less.error.cannot_open": "无法打开 '{file}' 进行读取",
     "command.less.error.invalid_line_num_width": "行号宽度无效",
     "command.less.error.missing_input": "less：缺少文件名或管道输入",
+    "command.less.error.number_required": "{option} 后需要数字",
     "command.less.error.prefix": "less：",
     "command.less.error.usage_line": "用法：less [OPTION]... [FILE]...",
     "command.less.option.IGNORE-CASE": "在所有搜索中忽略大小写",
