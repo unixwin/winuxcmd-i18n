@@ -2918,7 +2918,6 @@
     "legacy.19ce9278e37507b3": "rm：递归操作 '",
     "legacy.1a19665b0d1883bc": "runcon： ",
     "legacy.1a5c1d81061e82f8": "file: Windows 上无 magic 文件格式",
-    "legacy.1ac036338d4e0260": "chroot： ",
     "legacy.1b550dc83ae44dcc": "无效的负数上限",
     "legacy.1b76da65a309145a": " 值\n",
     "legacy.1b776e86718561c1": "没有可重复的行",
@@ -3134,7 +3133,6 @@
     "legacy.5f3e6cc1c845190d": "install: strip 进程异常终止",
     "legacy.5fd415158ed999a6": "  - 'month'",
     "legacy.6001e57044817b78": " -p, --tree-parent <column>       指定子父关系的父列",
-    "legacy.601320a03e8c6a75": "chroot：不支持在 ",
     "legacy.602209e66332a0be": "  -u, --unquoted            不给输出加引号",
     "legacy.60546af7bf20dcc1": "date：转换时间失败\n",
     "legacy.608b77ca6f08d91c": "0\tstring\t%PDF-\tPDF 文档",
@@ -3445,7 +3443,6 @@
     "legacy.c3c1d5e013e77f89": "模式偏移无效",
     "legacy.c3fe11a257903a72": "块大小无效",
     "legacy.c43e52344233bcc8": "namei: 缺少操作数",
-    "legacy.c499f237ebfba7ec": "尝试 'chroot --help' 获取更多信息。\n",
     "legacy.c49d10ed16ea896c": "column: 列数上限必须大于零",
     "legacy.c5cdd4f84ec93955": "请尝试使用 'sort --help' 获取更多信息。",
     "legacy.c5d71153b46e5c23": "grep： ",
@@ -3455,7 +3452,6 @@
     "legacy.c65dba8792de8357": "PE32+ 标头被截断",
     "legacy.c69b9b00a4a401e1": "：输入/输出错误\n",
     "legacy.c70d2c0e49ec5521": " -igncr",
-    "legacy.c71d107da7ba2720": "Windows\n",
     "legacy.c77871d22875ec46": "将列表排成列。",
     "legacy.c7afa71eb81fcab5": "  总计",
     "legacy.c8426273fa828048": " -> ",
@@ -4204,7 +4200,12 @@
     "command.unexpand.error.tab_repeat_not_last": "'{specifier}' specifier only allowed with the last value",
     "command.unexpand.error.tab_specifier_not_start": "'{specifier}' specifier not at start of number: '{text}'",
     "command.unexpand.error.tab_too_large": "tab stop is too large '{text}'",
-    "command.unexpand.error.tab_zero": "tab size cannot be 0"
+    "command.unexpand.error.tab_zero": "tab size cannot be 0",
+    "command.chroot.error.cannot_change_root": "无法将根目录更改为 '{newroot}'：{reason}",
+    "command.chroot.error.not_a_directory": "不是目录",
+    "command.chroot.error.skip_chdir_requires_root": "选项 --skip-chdir 只有在 NEWROOT 为旧的 '/' 时才允许",
+    "command.chroot.error.unsupported": "Windows 不支持更改根目录",
+    "command.chroot.help": "用法: chroot [OPTION] 新根目录 [COMMAND [ARG]...]\n  或:  chroot OPTION\n以新根目录作为根目录运行命令。\n\n      --groups=组列表        指定补充组，格式为 g1,g2,..,gN\n      --userspec=用户:组     指定要使用的用户和组（ID 或名称）\n      --skip-chdir           不将工作目录更改为 '/'\n      --help        显示此帮助并退出\n      --version     输出版本信息并退出\n\n如果未给出命令，则运行 '\"$SHELL\" -i'（默认：'/bin/sh -i'）。\n\n退出状态：\n  125  如果 chroot 命令本身失败\n  126  如果找到了命令但无法调用\n  127  如果找不到命令\n  -    否则为命令的退出状态\n\nWinuxCmd 说明：Windows 没有安全的 POSIX chroot 等效功能。此命令接受上述\nGNU 命令行形式，然后始终报告无法更改根目录并以 125 退出。\n"
   },
   "schema": 1
 }
