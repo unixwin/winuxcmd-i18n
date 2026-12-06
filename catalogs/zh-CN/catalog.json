@@ -3083,7 +3083,6 @@
     "legacy.7be0872b5f0b31de": "--tag 和 --untagged 不能同时使用",
     "legacy.7cd8b82edc54c966": "lsof：警告：未启用 SeDebugPrivilege；输出可能不完整",
     "legacy.7d0eb07ca31c396b": "comm: ",
-    "legacy.7d225005e89a9d2a": "updatedb：写入数据库失败",
     "legacy.7de7ae0551baf2d5": "': 不是目录\n",
     "legacy.7dfe466a8c65ddde": "缺少操作数",
     "legacy.7e4fdcd2771356c2": "获取第一个进程失败",
@@ -3184,7 +3183,6 @@
     "legacy.a543ef0adb253ad0": "  -1, --one       仅显示所请求的月份",
     "legacy.a5872325d1758786": "': 是一个目录\n",
     "legacy.a616197013aac237": "  - 'seconds'",
-    "legacy.a68851edbc237066": "updatedb: 新数据库将为空",
     "legacy.a6e6864edb90e71e": "  - 'numbered', 't'",
     "legacy.a706511b3f1d9d18": "head: 读取 ' 时出错",
     "legacy.a72d239efb595ed8": "  -Q, --quiet-output        无正常输出",
@@ -3382,7 +3380,6 @@
     "legacy.f6cdc8e35365badb": "chgrp: 无法访问 '",
     "legacy.f76e044207bd20fc": " （没有那个文件或目录）",
     "legacy.f7ec8a595719d952": "0\tstring\tPK\\x03\\x04\tZip 归档数据",
-    "legacy.f904f86999e8a18c": "updatedb: ",
     "legacy.f92c4e45906315b6": "'standard input'：错误的文件描述符",
     "legacy.f98d16a2e673a36c": "要打补丁的文件： ",
     "legacy.f99049a9960e8b8c": "kill = ^U; ",
@@ -4052,7 +4049,14 @@
     "command.time.description": "运行 COMMAND，然后打印系统资源使用情况。\n\n命令作为子进程执行；其退出状态原样返回。命令结束后，资源报告被写入\n标准错误，或写入 -o/--output 命名的文件：\n\n  real <经过的挂钟时间（秒）>\n  user <用户 CPU 时间（秒）>\n  sys  <系统 CPU 时间（秒）>\n\n使用 -p/--portability 时，同样的三行采用 GNU time 的\n--portability 选项所要求的 POSIX 1003.2 风格。时间以秒\n打印，保留三位小数；默认格式在每个值后附加 's'，\n-p 格式不附加。\n\n使用 -f/--format 时，FORMAT 决定输出：资源\n说明符 %e（real）、%E（real，[h:]m:ss）、%U（user）、%S\n（system）、%P（CPU 百分比）、%M（最大常驻集合大小，\n单位 Kbytes）、%Z（页面大小）、%R（次要页面错误）、%x（退出状态）\n和 %C（命令行）会被展开；计数器没有 Windows\n数据来源的说明符（%K %D %p %X %F %W %c %w %I %O %r %s %k）展开\n为 0。使用 -v/--verbose 时，打印完整的逐字段报告。\n\n退出状态为 COMMAND 被调用时其自身的状态；否则为 127\n（COMMAND 找不到时）、126（能找到但\n无法调用时），time 本身失败时为 125。",
     "command.time.synopsis": "time [OPTION]... COMMAND [ARG]...",
     "command.true.description": "不执行任何操作，但成功退出。\n\n以表示成功的状态码退出。\n此命令常用于 shell 脚本，其中需要一个命令\n但不需要执行任何操作。",
-    "command.true.synopsis": "真"
+    "command.true.synopsis": "真",
+    "command.updatedb.error.cannot_create": "无法创建数据库 '{output}'",
+    "command.updatedb.error.empty_database": "新数据库将为空",
+    "command.updatedb.error.replace": "无法替换数据库 '{output}'",
+    "command.updatedb.error.root": "{root}：{reason}",
+    "command.updatedb.status.found": "找到 {count} 个路径。 ",
+    "command.updatedb.status.walking": "正在遍历 {root}...",
+    "command.updatedb.status.written": "数据库已写入 {output}。"
   },
   "schema": 1
 }
