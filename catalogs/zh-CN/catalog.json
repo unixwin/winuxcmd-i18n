@@ -2463,7 +2463,7 @@
     "command.vdir.option.x": "按行横向列出条目",
     "command.vdir.option.zero": "每个输出行以 NUL 而不是换行符结束",
     "command.vdir.synopsis": "vdir [OPTION]... [FILE]...",
-    "command.vmstat.description": "报告虚拟内存统计信息。\n在 Windows 上，报告内存、交换空间和 CPU 利用率。",
+    "command.vmstat.description": "报告虚拟内存统计信息。",
     "command.vmstat.option.active": "将内存拆分为活跃和非活跃",
     "command.vmstat.option.disk": "显示磁盘统计信息",
     "command.vmstat.option.disk-sum": "显示磁盘汇总",
