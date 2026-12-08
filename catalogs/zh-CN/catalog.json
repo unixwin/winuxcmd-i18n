@@ -2650,7 +2650,7 @@
     "command.vdir.option.x": "按行横向列出条目",
     "command.vdir.option.zero": "每个输出行以 NUL 而不是换行符结束",
     "command.vdir.synopsis": "vdir [OPTION]... [FILE]...",
-    "command.vmstat.description": "报告虚拟内存统计信息。\n在 Windows 上，报告内存、交换空间和 CPU 利用率。",
+    "command.vmstat.description": "报告虚拟内存统计信息。",
     "command.vmstat.error.delay": "delay 必须是正整数",
     "command.vmstat.error.delay_large": "delay 值过大",
     "command.vmstat.error.parse_argument": "无法解析参数：'{arg}'",
