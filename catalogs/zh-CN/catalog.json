@@ -3886,7 +3886,9 @@
     "legacy.e54657220bd5a693": " -E, --table-noextreme <columns>  don't count long text from the columns to column width",
     "legacy.f5f09205be542242": "file: [debug] using built-in magic tests",
     "legacy.f7ec8a595719d952": "0\tstring\tPK\\x03\\x04\tZip archive data",
-    "legacy.fdc47485cdb36a26": " -l, --table-columns-limit <num>  maximal number of input columns"
+    "legacy.fdc47485cdb36a26": " -l, --table-columns-limit <num>  maximal number of input columns",
+    "command.whereis.option.help": "显示此帮助并退出",
+    "command.whereis.option.version": "输出版本信息并退出"
   },
   "schema": 1
 }
