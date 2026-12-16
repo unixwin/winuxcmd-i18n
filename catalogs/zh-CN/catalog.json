@@ -4095,7 +4095,14 @@
     "command.wpm.status.links_user_skipped": "wpm：注意：用户范围链接未重建（未设置 LOCALAPPDATA）",
     "command.wpm.status.update_rollback_restored": "wpm：已恢复之前的安装",
     "command.wpm.error.update_rollback_failed": "wpm：回滚未能完整恢复之前的安装；请检查安装并运行 'wpm links rebuild --force'",
-    "command.wpm.status.update_rollback_links_pending": "wpm：注意：{} 个命令链接暂时无法重新链接；关闭所有 niu 会话后运行 'wpm links rebuild --force'"
+    "command.wpm.status.update_rollback_links_pending": "wpm：注意：{} 个命令链接暂时无法重新链接；关闭所有 niu 会话后运行 'wpm links rebuild --force'",
+    "command.hexdump.error.bad_byte_count": "转换字符 {conv} 的字节计数无效",
+    "command.hexdump.error.bad_color_name": "无效的颜色名称",
+    "command.hexdump.error.bad_color_value": "无效的颜色值",
+    "command.hexdump.error.bad_conversion_character": "无效的转换字符 %{text}",
+    "command.hexdump.error.bad_format": "无效的格式：{{{text}}}",
+    "command.hexdump.error.byte_count_with_multiple_conversions": "字节计数不能与多个转换字符一起使用",
+    "command.hexdump.error.s_needs_precision_or_byte_count": "%s 需要精度或字节计数"
   },
   "schema": 1
 }
