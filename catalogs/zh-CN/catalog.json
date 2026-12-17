@@ -2657,6 +2657,7 @@
     "command.vmstat.error.parse_argument_range": "无法解析参数：'{arg}'：数值结果超出范围",
     "command.vmstat.error.partition": "找不到磁盘/分区 {name}",
     "command.vmstat.error.slabinfo": "无法创建 slabinfo 结构",
+    "command.vmstat.error.slabinfo_unavailable": "vmstat: {message}: 没有那个文件或目录",
     "command.vmstat.error.unit": "-S 需要 k、K、m 或 M（默认为 KiB）",
     "command.vmstat.option.active": "将内存拆分为活跃和非活跃",
     "command.vmstat.option.disk": "显示磁盘统计信息",
