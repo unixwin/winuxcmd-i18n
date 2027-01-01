@@ -270,6 +270,7 @@
     "command.cpio.error.not_created": "cpio: {name} 未创建：存在更新或同龄的版本",
     "command.cpio.synopsis": "cpio [OPTION]",
     "command.csplit.description": "将由 PATTERN(s) 分隔的 FILE 各部分输出到文件 'xx00'、'xx01'……\n\n长选项的必需参数对于短选项同样是必需的。\n\nPATTERN 是行号或 /regex/ 模式。\n\n注意：此实现支持常见的 GNU 行号、正则表达式、\n跳过、重复、抑制匹配行和空文件行为。",
+    "command.csplit.error.input_disappeared": "输入已消失",
     "command.csplit.error.line_out_of_range": "'{}': 行号超出范围",
     "command.csplit.error.match_not_found": "'{}': 未找到匹配",
     "command.csplit.option.digits": "使用指定的位数",
